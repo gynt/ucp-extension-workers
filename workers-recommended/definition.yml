@@ -1,7 +1,7 @@
 name: workers-recommended
 display-name: Worker improvements Recommended
 author: gynt
-version: 1.0.1
+version: 0.0.3
 type: plugin
 game:
 - SHC==1.41
